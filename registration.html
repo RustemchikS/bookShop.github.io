@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/reg_vhod.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="scripts/registration.js"></script>
+    <title>Регистрация</title>
+</head>
+<body>
+<div class="message-alert">
+    <p>Пользователь создан</p>
+</div>
+    <div class="registration-box">
+  <a href="index.html"><svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 529.578 529.578" style="enable-background:new 0 0 529.578 529.578; width: 30px; margin-right:100%;" xml:space="preserve"><g><g><path d="M266.032,529.578c146.691,0,263.546-119.342,263.546-263.546S410.237,0,266.032,0S0,119.342,0,266.032 S119.342,529.578,266.032,529.578z M266.032,24.863c131.773,0,238.683,106.91,238.683,238.683s-106.91,238.683-238.683,238.683 S27.349,395.319,27.349,263.546S134.259,24.863,266.032,24.863z" fill="#000000" style="fill: rgb(138, 192, 21);"></path><path d="M300.84,407.75c2.486,2.486,4.973,4.973,9.945,4.973c2.486,0,4.973,0,7.459-2.486c4.973-4.973,4.973-12.431,0-17.404 L206.361,268.519l111.883-126.8c4.973-4.973,4.973-12.431,0-17.404s-12.431-4.973-17.404,0L183.985,261.06 c-4.973,4.973-4.973,12.431,0,17.404L300.84,407.75z" fill="#000000" style="fill: rgb(138, 192, 21);"></path></g></g></svg></a>
+  <h2>Регистрация</h2>
+  <form class="form" method="post">
+    <input type="text" id="name" name="name" placeholder="Имя" required>
+    <input type="text" id="surname" name="surname" placeholder="Фамилия" required>
+    <input type="text" id="patronymic" name="patronymic" placeholder="Отчество" required>
+    <input type="text" name="login" placeholder="Логин" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="date" name="date" placeholder="Дата рождения" required>
+    <input type="password" name="password" placeholder="Пароль" required>
+    <button type="submit">Зарегистрироваться</button>
+  </form>
+    <p>Если у вас есть аккаунт, то <a href="vhod.html"><b>Войдите</b></a></p>
+
+</div>
+
+</body>
+</html>

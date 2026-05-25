@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/opisanie.css">
+    <link rel="stylesheet" href="style/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+  <script src="scripts/opisanie.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="message-alert">
+            <p>Заказ создан успешно</p>
+        </div>
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel">Заказ</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="zakaz-form">
+                <div class="modal-body">
+                    <div class="mb-4">
+                        <label for="email" class="form-label">Введите Email</label>
+                        <input type="email" class="form-control" name="email" id="email" placeholder="Email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-4">
+                        <label for="adres" class="form-label">Введите Адрес доставки</label>
+                        <input type="text" class="form-control" name="adres" id="adres" placeholder="Адрес">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-color">Заказать</button>
+                </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    <div class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <span style="color: #8ac115">All</span>Books
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Переключатель навигации">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" aria-current="page" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" href="katalog.html">Книги</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" href="zakaz.html">Заказать книгу</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" href="#futt">Наши контакты</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" aria-current="page" href="registration.html">Регистрация</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link noActive line-height-1" href="vhod.html">Войти</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="opisanie">
+        <div class="container-md">
+            <div class="row justify-content-between">
+                <div class="col-lg-6 col-md-6">
+                    <div class="image text-align-center py-2">
+                        <img src="img/books/osoboe_measo.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="information py-2">
+                        <p class="har">Характеристики и описание</p>
+                        <div class="info-block">
+                            <p>Основная информация</p>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>ISBN</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">978-5-6042677-4-5</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Название</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">Особое мясо</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Автор</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">Бастеррика Агустина</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Кол-во страниц</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">287</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Категория книги</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">Художественная литература</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Тип обложки</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">Твердый переплет</span>
+                                </div>
+                            </div>
+                            <div class="product-row d-flex">
+                                <div class="product-params">
+                                    <span class="product-params-decor"><span>Год выпуска</span></span>
+                                </div>
+                                <div class="product-params__cell">
+                                    <span id="productNmId" class="product-params__copy">2020</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="opis-block">
+                            <p>Описание</p>
+                            <div class="opis-text">
+                                <p>Внезапное появление смертоносного вируса, поражающего животных, стремительно меняет облик мира. Все они - от домашних питомцев до диких зверей - подлежат немедленному уничтожению с целью нераспространения заразы. Употреблять их мясо в пищу категорически запрещено. В этой чрезвычайной ситуации, грозящей массовым голодом, правительства разных стран приходят к радикальному решению: легализовать разведение, размножение, убой и переработку человеческой плоти. Узаконенный каннибализм разделяет общество на две группы: тех, кто ест, и тех, кого съедят.</p>
+                            </div>
+                        </div>
+
+                        <div class="zakazat-block">
+                            <div class="zakazat d-flex justify-content-between">
+                                <div class="price">
+                                    <p>Стоимость: <span class="price-color">2000</span> ₽</p>
+                                </div>
+                                <div class="button">
+                                    <button type="button" class="btn btn-color" data-bs-toggle="modal" data-bs-target="#exampleModal">Заказать</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="futt">
+        <div>
+            <div class="container-md">
+                <div class="row justify-content-between footer">
+                    <div class="col-md-4 col-lg-4 logo">
+                        <a href="index.html" class=" d-flex me-2 mb-md-0 lh-1 justify-content-md-start justify-content-center" aria-label="AllSpare">
+                            <span style="color: #8ac115">All</span>Books
+                        </a>
+
+                    </div>
+                    <div class="col-md-4 col-lg-4">
+                        <ul class="d-flex list-unstyled justify-content-md-center justify-content-center text-footer">
+                            <li><a href="katalog.html" class="">Каталог книг</a></li>
+                            <li class="me-3 ms-3"><a href="zakaz.html" class="">Заказать товар</a></li>
+                            <li><a href="#" class="">Наши контакты</a></li>
+                        </ul>
+                        <ul class="d-flex list-unstyled justify-content-md-center justify-content-center icon-footer">
+                            <li><a href="#" class=""><svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="17.5" cy="17.5" r="17.5" fill="white"/>
+                                <path d="M17.5 22L14 25.5L12 19L6.5 17L27.5 9L23.5 27L16 20L20 17" stroke="#8ac115" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            </a>
+                            </li>
+                            <li><a href="#" class="me-3 ms-3"><svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="17.5" cy="17.5" r="17.5" fill="white"/>
+                                <path d="M27.004 24.3805H24.722C23.859 24.3805 23.599 23.6815 22.052 22.1335C20.7 20.8305 20.129 20.6685 19.787 20.6685C19.314 20.6685 19.185 20.7985 19.185 21.4495V23.5015C19.185 24.0565 19.005 24.3815 17.555 24.3815C16.1483 24.287 14.7842 23.8596 13.575 23.1346C12.3658 22.4096 11.3461 21.4077 10.6 20.2115C8.82901 18.0061 7.59641 15.4183 7 12.6535C7 12.3115 7.13 12.0015 7.782 12.0015H10.062C10.648 12.0015 10.859 12.2625 11.089 12.8655C12.196 16.1235 14.085 18.9575 14.852 18.9575C15.146 18.9575 15.274 18.8275 15.274 18.0945V14.7385C15.177 13.2075 14.364 13.0785 14.364 12.5245C14.3743 12.3783 14.4411 12.2419 14.5504 12.1443C14.6596 12.0466 14.8026 11.9954 14.949 12.0015H18.533C19.023 12.0015 19.185 12.2455 19.185 12.8315V17.3615C19.185 17.8505 19.395 18.0125 19.543 18.0125C19.837 18.0125 20.063 17.8505 20.602 17.3125C21.7569 15.9031 22.7008 14.3334 23.404 12.6525C23.4756 12.4504 23.6116 12.2775 23.7909 12.16C23.9703 12.0426 24.1832 11.9873 24.397 12.0025H26.678C27.362 12.0025 27.507 12.3445 27.362 12.8325C26.5321 14.6908 25.5056 16.4548 24.3 18.0945C24.054 18.4695 23.956 18.6645 24.3 19.1045C24.526 19.4465 25.326 20.1145 25.863 20.7495C26.645 21.5295 27.294 22.4315 27.785 23.4195C27.981 24.0555 27.655 24.3805 27.004 24.3805Z" fill="#8ac115"/>
+                            </svg>
+                            </a>
+                            </li>
+                            <li><a href="#" class=""><svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="17.5" cy="17.5" r="17.5" fill="white"/>
+                                <path d="M16 21L21.19 18L16 15V21ZM27.56 13.17C27.69 13.64 27.78 14.27 27.84 15.07C27.91 15.87 27.94 16.56 27.94 17.16L28 18C28 20.19 27.84 21.8 27.56 22.83C27.31 23.73 26.73 24.31 25.83 24.56C25.36 24.69 24.5 24.78 23.18 24.84C21.88 24.91 20.69 24.94 19.59 24.94L18 25C13.81 25 11.2 24.84 10.17 24.56C9.27 24.31 8.69 23.73 8.44 22.83C8.31 22.36 8.22 21.73 8.16 20.93C8.09 20.13 8.06 19.44 8.06 18.84L8 18C8 15.81 8.16 14.2 8.44 13.17C8.69 12.27 9.27 11.69 10.17 11.44C10.64 11.31 11.5 11.22 12.82 11.16C14.12 11.09 15.31 11.06 16.41 11.06L18 11C22.19 11 24.8 11.16 25.83 11.44C26.73 11.69 27.31 12.27 27.56 13.17Z" fill="#8ac115"/>
+                            </svg>
+                            </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                    <div class="col-md-4 col-lg-4">
+                        <p class="d-flex justify-content-md-end justify-content-center phone-addres"><span class="badge"><svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.41889 7.35722C4.77889 10.03 6.97 12.2117 9.64278 13.5811L11.7206 11.5033C11.9756 11.2483 12.3533 11.1633 12.6839 11.2767C13.7417 11.6261 14.8844 11.815 16.0556 11.815C16.575 11.815 17 12.24 17 12.7594V16.0556C17 16.575 16.575 17 16.0556 17C7.18722 17 0 9.81278 0 0.944444C0 0.425 0.425 0 0.944444 0H4.25C4.76944 0 5.19444 0.425 5.19444 0.944444C5.19444 2.125 5.38333 3.25833 5.73278 4.31611C5.83667 4.64667 5.76111 5.015 5.49667 5.27944L3.41889 7.35722Z" fill="white"/>
+                            </svg>
+                            </span>+7 (495) 128-95-60</p>
+                        </p>
+                        <p class="d-flex justify-content-md-end justify-content-center phone-addres" width="50"><span class="badge"><svg width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 9.5C6.33696 9.5 5.70107 9.23661 5.23223 8.76777C4.76339 8.29893 4.5 7.66304 4.5 7C4.5 6.33696 4.76339 5.70107 5.23223 5.23223C5.70107 4.76339 6.33696 4.5 7 4.5C7.66304 4.5 8.29893 4.76339 8.76777 5.23223C9.23661 5.70107 9.5 6.33696 9.5 7C9.5 7.3283 9.43534 7.65339 9.3097 7.95671C9.18406 8.26002 8.99991 8.53562 8.76777 8.76777C8.53562 8.99991 8.26002 9.18406 7.95671 9.3097C7.65339 9.43534 7.3283 9.5 7 9.5ZM7 0C5.14348 0 3.36301 0.737498 2.05025 2.05025C0.737498 3.36301 0 5.14348 0 7C0 12.25 7 20 7 20C7 20 14 12.25 14 7C14 5.14348 13.2625 3.36301 11.9497 2.05025C10.637 0.737498 8.85652 0 7 0Z" fill="#8ac115"/>
+                            </svg>
+                            
+                            </span>проспект Созидателей, 35, Ульяновск</p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js" integrity="sha384-fbbOQedDUMZZ5KreZpsbe1LCZPVmfTnH7ois6mU1QK+m14rQ1l2bGBq41eYeM/fS" crossorigin="anonymous"></script>
+</body>
+</html>

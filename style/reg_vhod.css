@@ -1,0 +1,97 @@
+body {
+    font-family: "Roboto", sans-serif !important;
+    font-style: normal;
+    background: #3a3a3a;
+    padding: 0;
+}
+
+a{
+    text-decoration: none !important;
+    color: #3a3a3a;
+}
+.error{
+    color: red;
+    text-align: left;
+}
+.registration-box {
+  background: white;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.registration-box a{
+    cursor: pointer;
+}
+.registration-box h2 {
+  margin-bottom: 20px;
+  color: #3a3a3a;
+}
+.registration-box p>a{
+    font-style: bold !important;
+}
+form > input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  color: #3a3a3a;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #8ac115;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #618219;
+}
+form{
+    text-align: left;
+}
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e91e63;
+  margin-bottom: 10px;
+}
+
+
+.message-alert{
+    z-index: 100;
+    background-color: green;
+    width: auto;
+    top: 10px;
+    right: -1000px;
+    transition: right 0.05s ease;
+    border-radius: 15px;
+    position: fixed;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.mesActive{
+    display: block;
+    right: 20px;
+    transition: right 0.05s ease;
+}
+.message-alert p{
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    margin-bottom: 0;
+}

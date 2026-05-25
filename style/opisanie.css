@@ -1,0 +1,226 @@
+.opisanie .image img{
+    width: 100%;
+    height: auto;
+}
+.opisanie{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.opisanie .har{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 24px;
+    color: #3a3a3a;
+    text-align:left;
+    margin-bottom: 26px;
+}
+.opisanie .info-block{
+    margin-bottom: 20px;
+}
+.opisanie .info-block p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: #3a3a3a;
+    margin-bottom: 0px;
+}
+
+.product-row .product-params{
+    color: #868695;
+    text-align: left;
+    vertical-align: top;
+    width: 100%;
+    padding: 4px 0;
+    font-weight: 400;
+}
+.product-row .product-params-decor{
+    vertical-align: bottom;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+}
+
+.product-row .product-params-decor{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #868695;
+    margin-bottom: 0px;
+}
+
+.product-row .product-params-decor::after{
+    background-image: linear-gradient(90deg, #d3d4dd 50%, rgba(255, 255, 255, 0) 0%);
+    background-position: bottom;
+    background-repeat: repeat-x;
+    background-size: 3px 2px;
+}
+
+.product-row .product-params-decor::after{
+    content: "";
+    width: 100%;
+    height: 50px;
+    display: block;
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+}
+
+.product-row .product-params-decor span{
+    z-index: 1;
+    background-color: #fff;
+    padding-right: 12px;
+    position: relative;
+}
+
+.product-row .product-params__cell{
+    text-align: left;
+    vertical-align: bottom;
+    color: #242424;
+    width: auto;
+    padding: 4px 0 4px 12px;
+}
+
+.product-row .product-params__cell .product-params__copy{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    white-space: nowrap;
+    color: #868695;
+    margin-bottom: 0px;
+}
+
+.opisanie .opis-block{
+    margin-bottom: 20px;
+}
+
+.opisanie .opis-block p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: #3a3a3a;
+    margin-bottom: 0px;
+}
+
+.opis-block .opis-text{
+    width: 100%;
+    text-align: justify;
+}
+
+.opis-block .opis-text p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 0px;
+}
+.zakazat-block .price p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    color: #3a3a3a;
+    margin-bottom: 0px;
+}
+
+.zakazat-block .price p>span{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    color: #D1282B;
+    margin-bottom: 0px;
+}
+.zakazat-block .button{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    margin-bottom: 0px;
+}
+.zakazat-block .button .btn-color{
+    color: #fff;
+    background-color: #8ac115;
+}
+
+.zakazat-block .button .btn-color:hover{
+    color: #fff;
+    background-color: #8ac115;
+}
+
+.modal-footer .btn-color{
+    color: #fff;
+    background-color: #8ac115;
+}
+
+.modal-footer .btn-color:hover{
+    color: #fff;
+    background-color: #354b76;
+}
+
+label.error {
+    font-family: "Roboto", sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-size: 16px !important;
+    color: red !important;
+}
+
+.message-alert{
+    z-index: 100;
+    background-color: green;
+    width: auto;
+    top: 10px;
+    right: -1000px;
+    transition: right 0.05s ease;
+    border-radius: 15px;
+    position: fixed;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.mesActive{
+    display: block;
+    right: 20px;
+    transition: right 0.05s ease;
+}
+
+.message-alert p{
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.text-align-center{
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .opisanie .image img {
+        width: 500px;
+        height: auto;
+    }
+}
+@media (max-width: 1192px) {
+    .opisanie .image img {
+        width: 400px;
+        height: auto;
+    }
+}
+
+@media (max-width: 424px) {
+    .opisanie .image img {
+        width: 300px;
+        height: auto;
+    }
+}

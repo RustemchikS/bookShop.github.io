@@ -1,0 +1,83 @@
+body{
+    font-family: "Roboto", sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal;
+    padding: 0;
+
+}
+/* header */
+a{
+    text-decoration: none !important;
+}
+
+.header{
+    background-color: #3a3a3a;
+    padding: 17px 58px 17px 58px;
+    
+}
+
+.header .container-fluid{
+    padding: 0;
+}
+
+.header nav{
+    background-color: #3a3a3a;
+}
+.header .navbar-brand {
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    font-style:normal;
+    font-size: 20px;
+    color: #ffffff;
+}
+.header .navbar-brand img{
+    margin-right: 10px;
+}
+
+.header .navbar-brand:hover {
+    color: #ffffff;
+}
+
+.header .nav-link{
+    margin-right: 22px;
+}
+
+.header .noActive{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.line-height-1{
+    line-height: 1;
+}
+
+.header .noActive:hover{
+    border-bottom: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.header .active{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff !important;
+    font-size: 16px;
+    border-bottom: 1px solid #ffffff;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+.navbar-toggler {
+    background-color: #ffffff !important;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2030%2030'%3E%3Cpath%20stroke='rgba%2832,%2047,%2077,%200.75%29'%20stroke-linecap='round'%20stroke-miterlimit='10'%20stroke-width='2'%20d='M4%207h22M4%2015h22M4%2023h22'/%3E%3C/svg%3E") !important;
+}

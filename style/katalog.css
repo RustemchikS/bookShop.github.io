@@ -1,0 +1,125 @@
+.katalog{
+    padding-top: 31px;
+    padding-bottom: 31px;
+}
+.katalog p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    color: #202F4D;
+    text-decoration: none;
+    border: none;
+    margin-bottom: 0px;
+}
+
+
+.kategori{
+    margin-bottom: 20px;
+}
+
+.kategori p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 24px;
+    text-align: left;
+    color: #000000;
+    text-decoration: none;
+    border: none;
+    margin-bottom: 0px;
+}
+.kategori .btn-group a{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+.kategori .btn-group .btn-group-color{
+    background-color: #8ac115;
+    color: #ffffff;
+}
+
+.kategori .btn-group .btn-group-color:hover{
+    background-color: #78a21e;
+    color: #ffffff;
+}
+
+.btn-group .active{
+    background-color: #78a21e !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.products{
+    padding-left: 20px;
+    padding-right: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+
+.products .card-image{
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 1px;
+    text-align: center;
+}
+.products .card-image img{
+    height: 200px;
+    width: 166px;
+}
+
+.products .card-body h5{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #3a3a3a;
+    margin-bottom: 0px;
+}
+
+.products .stoimost{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #3a3a3a;
+    margin-bottom: 0px;
+}
+
+.products .price{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: red;
+    margin-bottom: 0px;
+}
+.products .btn-color-lg{
+    background-color: #8ac115;
+    color: #ffffff;
+}
+
+.products .btn-color-lg:hover{
+    background-color: #78a21e;
+    color: #ffffff;
+}
+
+
+
+/* media */
+@media (max-width: 991.98px){
+    .products{
+        grid-template-columns: auto auto;
+    }
+}
+
+@media (max-width: 611px){
+    .products{
+        padding: 0;
+        grid-template-columns: auto;
+    }
+}

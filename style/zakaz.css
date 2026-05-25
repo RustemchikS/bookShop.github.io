@@ -1,0 +1,85 @@
+
+.message-alert{
+    z-index: 100;
+    background-color: green;
+    width: auto;
+    top: 10px;
+    right: -1000px;
+    transition: right 0.05s ease;
+    border-radius: 15px;
+    position: fixed;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.mesActive{
+    display: block;
+    right: 20px;
+    transition: right 0.05s ease;
+}
+
+
+.message-alert p{
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.zakaz{
+    padding-top: 31px;
+    padding-bottom: 45px;
+}
+label.error {
+    font-family: "Roboto", sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-size: 16px !important;
+    color: red !important;
+}
+.zakaz .zapform{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    color: #000000;
+    margin-bottom: 2px;
+}
+
+.form{
+    padding-left: 300px;
+    padding-right: 300px;
+}
+
+.form form>div>label{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #3a3a3a;
+}
+
+.form .btn-color{
+    background-color: #8ac115;
+    color: #ffffff;
+}
+
+.form .btn-color:hover{
+    background-color: #344a76;
+    color: #ffffff;
+}
+
+
+
+/* media */
+@media (max-width: 991.98px){
+    .form{
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
